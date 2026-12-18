@@ -1,0 +1,58 @@
+.goal{text-wrap:pretty}
+.story p,.story blockquote{text-wrap:pretty}
+#feedback{font-size:clamp(13px,.98vw,15px)}
+.grille{padding:21px;gap:4px}
+.plate svg{width:19px;left:calc(50% - 9.5px);top:1px}
+.tile{font-size:clamp(10px,1.37vh,15px)}
+.newspaper{background-color:#f2dfb6}
+.newspaper:before{display:none}
+.masthead{font:bold clamp(52px,4.3vw,76px)/1.15 var(--body);letter-spacing:-.058em;text-align:center}
+.edition{display:flex;justify-content:space-between;align-items:center;gap:.72em;border-top:4px double currentColor;border-bottom:1px solid currentColor;padding:.52em .2em;margin:.5em 0 0;font-size:clamp(12px,.96vw,16px)}
+.edition span:nth-child(2){color:#92331c}
+.newspaper .poetry,.unprinted{min-height:clamp(310px,39vh,425px);padding:1.4em 0}
+.newspaper .poetry p{font-size:clamp(22px,1.72vw,32px);line-height:1.47}
+.newspaper .nameLine{border-bottom:1px dotted #5c3e2b93;margin-top:1em}
+.folio{padding-top:10px;border-top:1px solid currentColor;text-align:center;font:500 13px var(--mono)}
+.unprinted{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.windowSketch{width:43%;height:auto;opacity:.82;transform:rotate(-5deg)}
+.unprinted p{margin-top:.9em;transform:rotate(-3deg);font:italic 1.15em var(--body);color:#313c45}
+@media(min-width:961px) and (max-height:830px){
+ .samples{margin:.82em 0 1.05em}
+ .samples span{padding-block:.3em}
+ .caption{padding-bottom:8px}
+}
+@media(min-width:961px) and (max-height:708px){
+ .inside{--hh:62px;--bookpad:24px;--pane:clamp(504px,44vw,625px);--base:18px}
+ .inside #stage{padding-block:22px 15px}
+ .spread{gap:5.2vw}
+ .boardActions{padding-top:10px;margin-top:10px}
+ .boardBody{margin:.54em 0 .3em}
+ .photos{padding-block:13px 16px}
+ .photo{width:min(31%,22.2vh)}
+ .photos{justify-content:center}
+ .paper:before{height:21px;top:-11px}
+ .dossier h3:not(.display){font-size:26px}
+ .goal{font-size:16px;line-height:1.35}
+ .caption{font-size:.77rem;padding-bottom:7px}
+ .samples{margin:.52em 0 .79em}
+ .samples span{padding:.25em;font-size:18px}
+ .samples svg{height:32px}
+ .lock{padding-block:4px}
+ .roller b{line-height:1.15}
+ .scene3 .grille{width:218px;padding:20px;gap:3px}
+ .scene3 .spin button{min-height:38px}
+ .chart{height:216px}
+ .darkbtn{min-height:46px}
+ .result{padding-top:1em}
+ .story h2{font-size:clamp(41px,3.95vw,55px)}
+ .newspaper .poetry,.unprinted{min-height:300px}
+ .newspaper .poetry p,.poetry p{font-size:22px}
+ .newspaper .poetry,.poetry{padding-block:1em}
+ .masthead{font-size:50px}
+}
+@media(min-height:821px) and (min-width:961px) and (min-aspect-ratio:19/10){
+ .inside{--bookpad:36px}
+ .samples{margin:1em 0}
+ .photos{padding-block:.7em}
+ .boardActions{margin-top:.85em;padding-top:.85em}
+}

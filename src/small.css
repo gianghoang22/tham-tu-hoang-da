@@ -1,0 +1,57 @@
+@media(max-height:820px) and (min-width:961px){
+ .inside{--hh:72px;--bookpad:32px;--base:clamp(18px,1.46vw,21px)}
+ .inside #stage{padding-block:28px}
+ .caption{padding-bottom:9px}
+ .dossier h3:not(.display){margin:.38em 0 .15em}
+ .boardBody{margin:.7em 0 .54em}
+ .boardActions{padding-top:.7em;margin-top:.7em}
+ .story h2{font-size:clamp(41px,4vw,60px)}
+ .story .tip{margin-top:1.15em}
+ .story .voice{margin-bottom:1.13em}
+ .scene3 .grille{width:clamp(226px,30.8vh,280px)}
+ .scene3 .spin button{min-height:42px}
+ .scene3 .spin{margin-top:-4px}
+ .scene3 .boardBody{margin-bottom:0}
+ .chart{height:clamp(222px,31vh,280px)}
+ .result{padding-top:1.6em}
+ .poetry{min-height:365px}
+}
+@media(min-width:961px) and (max-width:1179px){
+ .inside{--pane:48vw;--bookpad:27px;--base:18px}
+ .inside #stage{padding-inline:3.8vw}
+ .story{padding-left:0}
+ .spread{gap:4.25vw}
+ .darkbtn{font-size:15px;padding-inline:1.05em}
+ .reset{font-size:14px}
+ .chart{min-height:234px}
+}
+@media(max-width:960px){
+ .spread{display:flex;flex-direction:column;gap:38px;max-width:620px}
+ .inside #stage{padding-inline:4vw}
+ .story{padding-left:0}
+ .ticks{display:none}
+ .inside #nav{gap:16px}
+ .progress{padding-left:16px}
+ .how,.tip{margin-top:10px}
+ .paper{padding:24px}
+ .paper:before{height:25px;top:-11px}
+ .inside #tools{gap:8px}
+ .inside #tools .notebook{margin-right:6px}
+ .darkbtn,.reset{font-size:14px}
+ .caption{font-size:12px}
+}
+@media(max-width:650px){
+ .progress{display:none}
+ .inside header{padding:0 14px}
+ .inside .ghost,#nav .ghost{font-size:13px}
+ .paper{padding:22px 16px}
+ .stop{min-width:72px;padding:3px 4px}
+ .boardActions{flex-wrap:wrap}
+ .darkbtn{padding:0 15px}
+ .lock{padding:6px 29px;gap:6px}
+ .stamp{font-size:14px;padding:3px 4px}
+ .samples{gap:4px}
+ .samples span{padding:5px}
+ dialog{padding:30px 20px 26px}
+ .story .kicker:after{display:none}
+}

@@ -1,0 +1,15 @@
+# Local environment and test output
+.vscode/
+.idea/
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+tmp/
+test-results/
+playwright-report/
+.DS_Store
+Thumbs.db
+assets/raw.png
+assets/land.jpg
